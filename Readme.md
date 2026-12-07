@@ -22,6 +22,10 @@ While it's no longer a good time-limited test, you can still use this test to ge
 
 Run `python tests/submission_tests.py` to see which thresholds you pass.
 
+Run the unmodified starter kernel now, within your browser:
+
+[![Run the starter kernel on env.now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/anthropics/original_performance_takehome?entrypoint=perf_takehome.py)
+
 ## Warning: LLMs can cheat
 
 None of the solutions we received on the first day post-release below 1300 cycles were valid solutions. In each case, a language model modified the tests to make the problem easier.
